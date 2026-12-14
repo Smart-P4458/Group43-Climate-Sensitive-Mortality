@@ -1,0 +1,12 @@
+artifact,path,exists,size_bytes
+Train.csv,C:\Users\SMART P\Documents\Development\DSA_Capstone_Project_2\data\raw\Train.csv,True,489934
+Test.csv,C:\Users\SMART P\Documents\Development\DSA_Capstone_Project_2\data\raw\Test.csv,True,139713
+M6 tuning summary,C:\Users\SMART P\Documents\Development\DSA_Capstone_Project_2\reports\M6_Tuning_Summary.csv,True,717
+M6 grouped CV comparison,C:\Users\SMART P\Documents\Development\DSA_Capstone_Project_2\reports\M6_Grouped_CV_Comparison.csv,True,582
+M6 tuning report,C:\Users\SMART P\Documents\Development\DSA_Capstone_Project_2\reports\M6_Robust_Validation_Tuning_Report.json,True,7834
+M6 tuned Decision Tree,C:\Users\SMART P\Documents\Development\DSA_Capstone_Project_2\models\tuned\m6_tuned_decision_tree.joblib,True,8084
+M7 OOF predictions and errors,C:\Users\SMART P\Documents\Development\DSA_Capstone_Project_2\reports\M7\M7_Grouped_OOF_Predictions_and_Errors.csv,True,444984
+M7 threshold trade-off,C:\Users\SMART P\Documents\Development\DSA_Capstone_Project_2\reports\M7\M7_Threshold_Tradeoff.csv,True,2149
+M7 fold audit,C:\Users\SMART P\Documents\Development\DSA_Capstone_Project_2\reports\M7\M7_Grouped_Fold_Audit.csv,True,233
+M7 feature importance,C:\Users\SMART P\Documents\Development\DSA_Capstone_Project_2\reports\M7\M7_Decision_Tree_Feature_Importance.csv,True,2910
+M7 evaluation report,C:\Users\SMART P\Documents\Development\DSA_Capstone_Project_2\reports\M7\M7_Model_Selection_Error_Analysis_Report.json,True,1850

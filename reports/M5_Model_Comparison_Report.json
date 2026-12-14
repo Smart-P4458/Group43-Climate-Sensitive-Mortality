@@ -1,0 +1,108 @@
+{
+    "project": "Climate-Sensitive Mortality Classification and Environmental Surveillance in Uganda",
+    "milestone": "M5 - Multiple Algorithms and Comparative Model Evaluation",
+    "target": "is_climate_sensitive",
+    "source_train_shape": [
+        3146,
+        13
+    ],
+    "source_test_shape": [
+        1030,
+        12
+    ],
+    "excluded_predictors": [
+        "is_climate_sensitive",
+        "ID",
+        "deathdate"
+    ],
+    "predictor_columns": [
+        "zone",
+        "gender",
+        "age",
+        "avg_temperature",
+        "max_temperature",
+        "min_temperature",
+        "precipitation",
+        "latitude",
+        "longitude",
+        "location"
+    ],
+    "numeric_columns": [
+        "age",
+        "avg_temperature",
+        "max_temperature",
+        "min_temperature",
+        "precipitation",
+        "latitude",
+        "longitude"
+    ],
+    "categorical_columns": [
+        "zone",
+        "gender",
+        "location"
+    ],
+    "random_state": 42,
+    "validation_size": 0.2,
+    "validation_rows": 630,
+    "provisional_candidate": "Decision Tree",
+    "comparison": [
+        {
+            "model": "Decision Tree",
+            "accuracy": 0.7238095238095238,
+            "balanced_accuracy": 0.6835365853658537,
+            "precision_class_0": 0.6173469387755102,
+            "recall_class_0": 0.55,
+            "f1_class_0": 0.5817307692307693,
+            "precision_class_1": 0.771889400921659,
+            "recall_class_1": 0.8170731707317073,
+            "f1_class_1": 0.7938388625592417,
+            "macro_f1": 0.6877848158950055,
+            "roc_auc": 0.7331042128603104,
+            "average_precision": 0.8020707967728027
+        },
+        {
+            "model": "Logistic Regression",
+            "accuracy": 0.7365079365079366,
+            "balanced_accuracy": 0.6701219512195122,
+            "precision_class_0": 0.6875,
+            "recall_class_0": 0.45,
+            "f1_class_0": 0.5439560439560439,
+            "precision_class_1": 0.7510288065843621,
+            "recall_class_1": 0.8902439024390244,
+            "f1_class_1": 0.8147321428571429,
+            "macro_f1": 0.6793440934065934,
+            "roc_auc": 0.7454101995565411,
+            "average_precision": 0.8161890163445085
+        },
+        {
+            "model": "Random Forest",
+            "accuracy": 0.7158730158730159,
+            "balanced_accuracy": 0.6563747228381375,
+            "precision_class_0": 0.6273291925465838,
+            "recall_class_0": 0.4590909090909091,
+            "f1_class_0": 0.5301837270341208,
+            "precision_class_1": 0.746268656716418,
+            "recall_class_1": 0.8536585365853658,
+            "f1_class_1": 0.7963594994311718,
+            "macro_f1": 0.6632716132326463,
+            "roc_auc": 0.748580931263858,
+            "average_precision": 0.8352413647648974
+        },
+        {
+            "model": "Extra Trees",
+            "accuracy": 0.7126984126984127,
+            "balanced_accuracy": 0.642350332594235,
+            "precision_class_0": 0.6382978723404256,
+            "recall_class_0": 0.4090909090909091,
+            "f1_class_0": 0.4986149584487535,
+            "precision_class_1": 0.7341513292433538,
+            "recall_class_1": 0.875609756097561,
+            "f1_class_1": 0.7986651835372637,
+            "macro_f1": 0.6486400709930086,
+            "roc_auc": 0.7327383592017738,
+            "average_precision": 0.8055346621904181
+        }
+    ],
+    "interpretation_limit": "Predictions concern the recorded target label. They do not establish individual climate causation or estimate population mortality risk.",
+    "model_status": "Experimental; requires further validation and domain review."
+}

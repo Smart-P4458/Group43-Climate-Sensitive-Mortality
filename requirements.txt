@@ -1,0 +1,29 @@
+﻿# ============================================================
+# GROUP 43
+# DSA Data Science and Machine Learning
+# Capstone Project 1
+# Climate-Sensitive Mortality Classification and
+# Environmental Surveillance in Uganda
+# Programme Track: DSN AI+ Incubator
+#
+# Verified environment: Python 3.12.16
+# ============================================================
+
+# Core data analysis
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+
+# Machine learning
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# Data visualization
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Interactive Python and notebook execution
+IPython==9.17.1
+ipykernel==7.3.0
+jupyterlab==4.6.4
+notebook==7.6.3

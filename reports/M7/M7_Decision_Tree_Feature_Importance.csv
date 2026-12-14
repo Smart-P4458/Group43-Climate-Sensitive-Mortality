@@ -1,0 +1,50 @@
+transformed_feature,importance
+numeric__age,0.9396555353902232
+categorical__gender_Female,0.032201755658455546
+numeric__precipitation,0.018186106727819753
+numeric__min_temperature,0.009956602223501362
+"categorical__location_Nakigo I, Iganga, Uganda",0.0
+"categorical__location_Kasokoso North, Iganga, Uganda",0.0
+"categorical__location_Kasokoso South, Iganga, Uganda",0.0
+"categorical__location_Kiboyo, Iganga, Uganda",0.0
+"categorical__location_Luyira, Mayuge, Uganda",0.0
+"categorical__location_Magada, Mbale City, Bugisa sub-region, Eastern Region, Uganda",0.0
+"categorical__location_Nabidongha B, Iganga, Uganda",0.0
+"categorical__location_Nakate Furniture, Entebbe Road, Akright City, Mawanyi, Entebbe City, Uganda",0.0
+"categorical__location_Nakavule A, Iganga, Uganda",0.0
+"categorical__location_Nakavule B, Iganga, Uganda",0.0
+"categorical__location_Nakisenyi, Iganga, Uganda",0.0
+"categorical__location_Nakigo Ii, Iganga, Uganda",0.0
+"categorical__location_Kabila, Kasonga, Kikuube, Western Region, Uganda",0.0
+"categorical__location_Namadhi B, Mayuge, Uganda",0.0
+"categorical__location_Namirali, Iganga, Uganda",0.0
+"categorical__location_Nawampendo, Bugweri, Uganda",0.0
+"categorical__location_Nawansinge, Iganga, Uganda",0.0
+"categorical__location_Nawanzu, Iganga, Uganda",0.0
+"categorical__location_Wairama, Iganga, Uganda",0.0
+"categorical__location_Walanga, Bugweri, Uganda",0.0
+"categorical__location_Walugogo Estate, Iganga, Uganda",0.0
+"categorical__location_Kakombo, Iganga, Uganda",0.0
+"categorical__location_Izimba, Iganga, Uganda",0.0
+"categorical__location_Kabayingire Primary School, Namakunyu, Mayuge, Uganda",0.0
+numeric__avg_temperature,0.0
+numeric__max_temperature,0.0
+numeric__latitude,0.0
+numeric__longitude,0.0
+categorical__zone_Peri_urban,0.0
+categorical__zone_Rural,0.0
+categorical__gender_Male,0.0
+"categorical__location_Brac Uganda Iganga Regional Branch, Bikadho Road, Nkaatu Propeer, Kasokoso North, Iganga, Eastern Region, Uganda",0.0
+"categorical__location_Brac Uganda Iganga Regional Branch, Bikadho Road, Nkaatu Propeer, Kasokoso North, Iganga, Uganda",0.0
+"categorical__location_Budhwege, Iganga, Uganda",0.0
+"categorical__location_Bukoyo, Iganga, Uganda",0.0
+"categorical__location_Bukwaya, Iganga, Uganda",0.0
+"categorical__location_Buligo North, Iganga, Uganda",0.0
+"categorical__location_Buligo South, Iganga, Uganda",0.0
+"categorical__location_Bulubandi Central B, Iganga, Uganda",0.0
+"categorical__location_Bulumwaki Church of Uganda Primary School, Kaliro Road, Nkono I, Nkono, Bulumwaki I, Iganga, Eastern Region, Uganda",0.0
+"categorical__location_Buluza, Iganga, Uganda",0.0
+"categorical__location_Bulyampindi Nursery School, Mayuge, Uganda",0.0
+"categorical__location_Buwaiswa, Mayuge, Uganda",0.0
+"categorical__location_Buwaya, Entebbe City, Uganda",0.0
+"categorical__location_Wante, Bugweri, Uganda",0.0

@@ -1,0 +1,14 @@
+column,in_train,in_test
+ID,True,True
+age,True,True
+avg_temperature,True,True
+deathdate,True,True
+gender,True,True
+is_climate_sensitive,True,False
+latitude,True,True
+location,True,True
+longitude,True,True
+max_temperature,True,True
+min_temperature,True,True
+precipitation,True,True
+zone,True,True

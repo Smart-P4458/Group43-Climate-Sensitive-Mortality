@@ -1,0 +1,44 @@
+{
+    "project": "Climate-Sensitive Mortality Classification and Environmental Surveillance in Uganda",
+    "milestone": "M4 - Feature Engineering and Baseline Modelling",
+    "target": "is_climate_sensitive",
+    "training_shape": [
+        2516,
+        4441
+    ],
+    "validation_shape": [
+        630,
+        4441
+    ],
+    "test_shape": [
+        1030,
+        4441
+    ],
+    "number_of_transformed_features": 4441,
+    "feature_engineering_decision": "Use M3 representation for initial baseline; no unsupported features invented.",
+    "models": [
+        {
+            "model": "Dummy \u2014 most frequent",
+            "accuracy": 0.6507936507936508,
+            "balanced_accuracy": 0.5,
+            "precision_class_1": 0.6507936507936508,
+            "recall_class_1": 1.0,
+            "f1_class_1": 0.7884615384615384,
+            "roc_auc": NaN,
+            "average_precision": NaN
+        },
+        {
+            "model": "Logistic Regression",
+            "accuracy": 0.7428571428571429,
+            "balanced_accuracy": 0.6760532150776053,
+            "precision_class_1": 0.7540983606557377,
+            "recall_class_1": 0.8975609756097561,
+            "f1_class_1": 0.8195991091314031,
+            "roc_auc": 0.7642239467849223,
+            "average_precision": 0.8365059351576092
+        }
+    ],
+    "validation_only": true,
+    "test_set_used_for_model_selection": false,
+    "interpretation_limit": "Prediction of the recorded label does not establish individual climate causation or estimate population mortality risk."
+}

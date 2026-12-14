@@ -1,0 +1,4 @@
+model,best_group_cv_balanced_accuracy,best_group_cv_std,mean_train_score_at_best,generalisation_gap,best_parameters
+Decision Tree,0.7288128414048566,0.023713518242746468,0.7288343883904994,2.154698564282853e-05,"{'model__min_samples_split': 5, 'model__min_samples_leaf': 5, 'model__max_depth': 3, 'model__criterion': 'entropy'}"
+Random Forest,0.7269356673328315,0.02463007119897378,0.7320276157178418,0.005091948385010259,"{'model__n_estimators': 150, 'model__min_samples_split': 2, 'model__min_samples_leaf': 10, 'model__max_features': 'sqrt', 'model__max_depth': 5}"
+Logistic Regression,0.7054565799890014,0.02674347080825563,0.7182511375505749,0.01279455756157355,"{'model__solver': 'lbfgs', 'model__C': 0.3}"

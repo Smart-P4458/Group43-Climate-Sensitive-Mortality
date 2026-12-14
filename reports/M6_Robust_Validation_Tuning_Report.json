@@ -1,0 +1,223 @@
+{
+    "project": "Climate-Sensitive Mortality Classification and Environmental Surveillance in Uganda",
+    "milestone": "M6 - Hyperparameter Tuning and Robust Validation",
+    "target": "is_climate_sensitive",
+    "group_column": "location",
+    "excluded_predictors": [
+        "ID",
+        "deathdate",
+        "is_climate_sensitive"
+    ],
+    "predictors": [
+        "zone",
+        "gender",
+        "age",
+        "avg_temperature",
+        "max_temperature",
+        "min_temperature",
+        "precipitation",
+        "latitude",
+        "longitude",
+        "location"
+    ],
+    "development_rows": 2516,
+    "internal_holdout_rows": 630,
+    "development_location_groups": 38,
+    "fold_audit": [
+        {
+            "fold": 1,
+            "fit_records": 2014,
+            "validation_records": 502,
+            "fit_groups": 32,
+            "validation_groups": 6,
+            "group_overlap": 0,
+            "fit_classes": [
+                0,
+                1
+            ],
+            "validation_classes": [
+                0,
+                1
+            ]
+        },
+        {
+            "fold": 2,
+            "fit_records": 2013,
+            "validation_records": 503,
+            "fit_groups": 30,
+            "validation_groups": 8,
+            "group_overlap": 0,
+            "fit_classes": [
+                0,
+                1
+            ],
+            "validation_classes": [
+                0,
+                1
+            ]
+        },
+        {
+            "fold": 3,
+            "fit_records": 2020,
+            "validation_records": 496,
+            "fit_groups": 30,
+            "validation_groups": 8,
+            "group_overlap": 0,
+            "fit_classes": [
+                0,
+                1
+            ],
+            "validation_classes": [
+                0,
+                1
+            ]
+        },
+        {
+            "fold": 4,
+            "fit_records": 1993,
+            "validation_records": 523,
+            "fit_groups": 29,
+            "validation_groups": 9,
+            "group_overlap": 0,
+            "fit_classes": [
+                0,
+                1
+            ],
+            "validation_classes": [
+                0,
+                1
+            ]
+        },
+        {
+            "fold": 5,
+            "fit_records": 2024,
+            "validation_records": 492,
+            "fit_groups": 31,
+            "validation_groups": 7,
+            "group_overlap": 0,
+            "fit_classes": [
+                0,
+                1
+            ],
+            "validation_classes": [
+                0,
+                1
+            ]
+        }
+    ],
+    "random_cv_comparison": [
+        {
+            "model": "Logistic Regression",
+            "balanced_accuracy_mean": 0.7079945744566465,
+            "balanced_accuracy_std": 0.021640745011991022,
+            "macro_f1_mean": 0.7063232252615486,
+            "roc_auc_mean": 0.741272992689417,
+            "train_balanced_accuracy_mean": 0.7200343578881055
+        },
+        {
+            "model": "Random Forest",
+            "balanced_accuracy_mean": 0.6921172187624414,
+            "balanced_accuracy_std": 0.017349266051046894,
+            "macro_f1_mean": 0.6888605436786117,
+            "roc_auc_mean": 0.7362830892395812,
+            "train_balanced_accuracy_mean": 1.0
+        },
+        {
+            "model": "Decision Tree",
+            "balanced_accuracy_mean": 0.5972026604148443,
+            "balanced_accuracy_std": 0.014214546103311614,
+            "macro_f1_mean": 0.5975460603103908,
+            "roc_auc_mean": 0.5972026604148443,
+            "train_balanced_accuracy_mean": 1.0
+        }
+    ],
+    "grouped_cv_comparison": [
+        {
+            "model": "Random Forest",
+            "balanced_accuracy_mean": 0.7108291469426178,
+            "balanced_accuracy_std": 0.027762311451665408,
+            "macro_f1_mean": 0.7064172055384405,
+            "macro_f1_std": 0.026535577789538765,
+            "roc_auc_mean": 0.7629282628218081,
+            "roc_auc_std": 0.030643181091496653,
+            "train_balanced_accuracy_mean": 0.9997708721598852
+        },
+        {
+            "model": "Logistic Regression",
+            "balanced_accuracy_mean": 0.694498409002023,
+            "balanced_accuracy_std": 0.026471776089736967,
+            "macro_f1_mean": 0.6910219874504461,
+            "macro_f1_std": 0.023748411815917834,
+            "roc_auc_mean": 0.7377301887310566,
+            "roc_auc_std": 0.0247196232697765,
+            "train_balanced_accuracy_mean": 0.7181064643436859
+        },
+        {
+            "model": "Decision Tree",
+            "balanced_accuracy_mean": 0.6299800125105129,
+            "balanced_accuracy_std": 0.029855751241030022,
+            "macro_f1_mean": 0.6286803376254355,
+            "macro_f1_std": 0.03173323963804135,
+            "roc_auc_mean": 0.6299800125105129,
+            "roc_auc_std": 0.029855751241030057,
+            "train_balanced_accuracy_mean": 1.0
+        }
+    ],
+    "tuning_summary": [
+        {
+            "model": "Decision Tree",
+            "best_group_cv_balanced_accuracy": 0.7288128414048566,
+            "best_group_cv_std": 0.023713518242746468,
+            "mean_train_score_at_best": 0.7288343883904994,
+            "generalisation_gap": 2.154698564282853e-05,
+            "best_parameters": {
+                "model__min_samples_split": 5,
+                "model__min_samples_leaf": 5,
+                "model__max_depth": 3,
+                "model__criterion": "entropy"
+            }
+        },
+        {
+            "model": "Random Forest",
+            "best_group_cv_balanced_accuracy": 0.7269356673328315,
+            "best_group_cv_std": 0.02463007119897378,
+            "mean_train_score_at_best": 0.7320276157178418,
+            "generalisation_gap": 0.005091948385010259,
+            "best_parameters": {
+                "model__n_estimators": 150,
+                "model__min_samples_split": 2,
+                "model__min_samples_leaf": 10,
+                "model__max_features": "sqrt",
+                "model__max_depth": 5
+            }
+        },
+        {
+            "model": "Logistic Regression",
+            "best_group_cv_balanced_accuracy": 0.7054565799890014,
+            "best_group_cv_std": 0.02674347080825563,
+            "mean_train_score_at_best": 0.7182511375505749,
+            "generalisation_gap": 0.01279455756157355,
+            "best_parameters": {
+                "model__solver": "lbfgs",
+                "model__C": 0.3
+            }
+        }
+    ],
+    "provisional_model": "Decision Tree",
+    "holdout_metrics": {
+        "accuracy": 0.746031746031746,
+        "balanced_accuracy": 0.7353658536585366,
+        "macro_f1": 0.728049728049728,
+        "roc_auc": 0.7830266075388027
+    },
+    "model_artifact": "C:\\Users\\SMART P\\Documents\\Development\\DSA_Capstone_Project_2\\models\\tuned\\m6_tuned_decision_tree.joblib",
+    "status": "Experimental; not approved for operational use.",
+    "limitations": [
+        "Predicts the supplied recorded label; does not establish individual climate causation.",
+        "Does not estimate population mortality risk.",
+        "Environmental feature provenance, units, time windows and prediction-time availability require domain verification.",
+        "Location-grouped CV evaluates transfer to held-out location groups represented in this dataset; it does not prove transfer to all future locations.",
+        "Internal holdout is a random record split and is not an unseen-location test.",
+        "No stakeholder-approved decision threshold or error-cost function has been established."
+    ]
+}

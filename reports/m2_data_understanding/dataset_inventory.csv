@@ -1,0 +1,5 @@
+dataset,rows,columns,memory_mb
+Train,3146,13,1.158
+Test,1030,12,0.355
+Data dictionary,13,2,0.002
+Climate features dictionary,17,4,0.005

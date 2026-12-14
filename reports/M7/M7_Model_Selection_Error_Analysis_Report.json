@@ -1,0 +1,35 @@
+{
+  "milestone": "M7 \u2014 Final Model Selection, Error Analysis and Threshold Evaluation",
+  "project": "Climate-Sensitive Mortality Classification and Environmental Surveillance in Uganda",
+  "selected_provisional_model": "Tuned Decision Tree",
+  "selection_basis": "Highest mean grouped-CV balanced accuracy in M6; close to Random Forest and not decisively superior.",
+  "m6_grouped_cv_balanced_accuracy": 0.728813,
+  "m6_internal_holdout": {
+    "accuracy": 0.746,
+    "balanced_accuracy": 0.7354,
+    "macro_f1": 0.728,
+    "roc_auc": 0.783
+  },
+  "m7_grouped_oof_default_threshold_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.7511923688394276,
+    "balanced_accuracy": 0.7218774041418478,
+    "precision_class_1": 0.8025134649910234,
+    "recall_class_1": 0.8191814294441051,
+    "f1_class_1": 0.8107617896009673,
+    "precision_class_0": 0.6497041420118344,
+    "recall_class_0_specificity": 0.6245733788395904,
+    "f1_class_0": 0.6368909512761021
+  },
+  "m7_grouped_oof_roc_auc": 0.7640943956000426,
+  "m7_grouped_oof_average_precision": 0.8354447012159922,
+  "threshold_policy": "No operational threshold selected; false-positive and false-negative costs have not been supplied by an authorised stakeholder.",
+  "limitations": [
+    "Predicts the supplied recorded label; does not establish individual climate causation.",
+    "Does not estimate population mortality risk because no population-at-risk denominator is available.",
+    "Environmental feature provenance, units, time windows and prediction-time availability require domain confirmation.",
+    "Internal holdout is a random split and is not an independent unseen-location test.",
+    "No external test data used for model or threshold selection.",
+    "Exploratory academic model; not approved for operational public-health use."
+  ]
+}

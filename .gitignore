@@ -1,0 +1,72 @@
+# ============================================================
+# GROUP 43 — CAPSTONE PROJECT 1
+# Climate-Sensitive Mortality Classification
+# ============================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+*.tmp
+*.log
+
+# Local backups
+*.backup_*
+*.bak
+*~
+
+# Raw, interim and processed datasets
+data/raw/*
+!data/raw/.gitkeep
+
+data/interim/*
+!data/interim/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Model artifacts
+models/*
+!models/.gitkeep
+*.pkl
+*.joblib
+*.model
+
+# Generated final execution evidence
+reports/final_runs/
+
+# Generated plots and HTML exports outside submission
+reports/figures/*
+!reports/figures/.gitkeep
+
+reports/html/*
+!reports/html/.gitkeep
+
+# Individual-level prediction and validation records
+*predictions*.csv
+*prediction*.csv
+*oof*.csv
+*holdout*.csv
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment and secret configuration
+.env
+.env.*
+!.env.example

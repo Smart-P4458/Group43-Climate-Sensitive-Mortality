@@ -1,0 +1,14 @@
+column,dtype,unique_values,missing_values
+ID,str,3146,0
+zone,str,2,0
+gender,str,2,0
+deathdate,str,2210,0
+age,float64,109,0
+avg_temperature,float64,2210,0
+max_temperature,float64,2210,0
+min_temperature,float64,2210,0
+precipitation,float64,2181,0
+latitude,float64,43,0
+longitude,float64,43,0
+location,str,39,0
+is_climate_sensitive,int64,2,0
